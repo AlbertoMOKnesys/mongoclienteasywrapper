@@ -828,7 +828,7 @@ async function FindPaginatedOptions(
 
     return await cursor.toArray();
   } catch (error) {
-    if (sessionOpts.session) throw error;
+    if (options.session) throw error;
     console.log("FindPaginatedOptions error:", error.message);
     return [];
   }
