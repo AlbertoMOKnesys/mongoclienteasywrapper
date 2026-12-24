@@ -4,6 +4,20 @@
 
   ---
 
+  ## [1.3.1] – 2026-12-23
+
+  ### Fixed
+
+  - **`FindPaginatedOptions`** — Failed queries now return `[]` instead of throwing a `ReferenceError`. When a `session` is active, the original driver error is re-thrown.
+
+  ### Tests
+
+  - Added coverage for the 28 exports that had no tests: pagination, `ND_` functions, population, atomic updates, array updates, sessions, and reconnection.
+  - Added the `MONGO_TEST_URI` environment variable to run the tests against another server.
+  - Total tests: 56 → 92.
+
+  ---
+
   ## [1.3.0] – 2026-08-13
 
   ### Added
